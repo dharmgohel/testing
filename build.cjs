@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');const out=path.join(__dirname,'dist');fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});for(const name of ['index.html','src','assets','vendor','traditional','_redirects'])fs.cpSync(path.join(__dirname,name),path.join(out,name),{recursive:true});console.log('Built static site in dist/');

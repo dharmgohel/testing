@@ -1,0 +1,14 @@
+{
+  "name": "studio-district-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "build": "node build.cjs",
+    "test": "node tests/logic.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
